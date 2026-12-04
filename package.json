@@ -1,0 +1,16 @@
+{
+  "name": "nexora",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "NEXORA - premium electronics storefront (front-end demonstration)",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "node scripts/build.mjs --serve",
+    "build": "node scripts/build.mjs",
+    "build:single": "node scripts/build.mjs --single",
+    "test": "node scripts/test-logic.mjs"
+  },
+  "dependencies": { "react": "^19.2.0", "react-dom": "^19.2.0" },
+  "devDependencies": { "esbuild": "^0.28.0" }
+}

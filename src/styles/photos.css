@@ -1,0 +1,23 @@
+/* Real photographs: full-bleed, unlike the transparent renders. Loaded last. */
+.orbit__card img { left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; filter: none; }
+.orbit__card.is-front:hover img { transform: scale(1.06); }
+.orbit__card::before { content: ''; position: absolute; inset: 55% 0 0; z-index: 1; background: linear-gradient(transparent, rgba(6,6,9,.92)); pointer-events: none; }
+.orbit__label { z-index: 1; color: #fff; }
+.orbit__card:nth-child(1) img { object-position: 36% 50%; }
+.orbit__card:nth-child(4) { background: #fff; }
+.orbit__card:nth-child(4) img { object-fit: contain; height: 82%; }
+.orbit__card:nth-child(6) img { object-fit: contain; height: 84%; }
+
+.tile, .tile.tile--laptops, .tile.tile--headphones { color: #fff; }
+.tile .tile__img, .tile--laptops .tile__img, .tile--headphones .tile__img { inset: 0; transform: none; }
+.tile .tile__img img { object-fit: cover; filter: none; }
+.tile:hover .tile__img img, .tile:focus-visible .tile__img img { transform: scale(1.06) translate(calc(var(--px) * 14px), calc(var(--py) * 10px)); }
+.tile--smartphones .tile__img img { object-position: 35% 50%; }
+.tile--smartwatches { background: #fff; }
+.tile--smartwatches .tile__img img { object-fit: contain; }
+.tile::after { z-index: 0; opacity: 1; background: linear-gradient(rgba(0,0,0,.3), transparent 25%, transparent 50%, rgba(0,0,0,.78)); }
+.tile:hover::after, .tile:focus-visible::after { background: linear-gradient(rgba(0,0,0,.3), transparent 25%, transparent 50%, rgba(0,0,0,.78)); }
+.tile > *:not(.tile__img) { z-index: 1; }
+
+.page__hero img.page__photo { width: min(320px, 30vw); aspect-ratio: 4 / 3; height: auto; object-fit: cover; border-radius: 18px; filter: none; margin-bottom: 0; }
+.page__hero img.page__photo[src] { box-shadow: 0 30px 60px -30px rgba(0,0,0,.8); }
